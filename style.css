@@ -1,3 +1,165 @@
-body { font-family: sans-serif; background-color: #f4f4f4; color: #333; padding: 20px; }
-.comando { background: white; padding: 15px; margin-bottom: 10px; border-left: 5px solid #2ecc71; border-radius: 4px; }
-h1 { color: #2c3e50; }
+/* ===== ESTILOS GENERALES ===== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;  
+    color: #333;
+
+    background-color: #f1f5f9;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+
+    background-size: 20px 20px;
+}
+
+/* ===== HEADER ===== */
+
+.hero{
+    position: relative;
+    height: 280px;
+    background:
+    linear-gradient(135deg, #5b0f1a, #7a1025);
+
+    background-image:
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(135deg, #5b0f1a, #7a1025);
+
+    background-size: 20px 20px, 20px 20px, cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.3);
+}
+
+.contenido-header{
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding: 20px;
+}
+
+.contenido-header h1{
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.contenido-header p{
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ===== CONTENEDOR ===== */
+
+#contenedor{
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* ===== TARJETAS ===== */
+
+.comando{
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    border-left: 6px solid #1c0650;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.comando:hover{
+    transform: translateY(-8px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* ===== ICONOS ===== */
+
+.icono{
+    font-size: 2rem;
+    background: #dcfce7;
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== TEXTO ===== */
+
+.contenido h2{
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+}
+
+.contenido p{
+    color: #555;
+    line-height: 1.6;
+
+    font-family: 'JetBrains Mono', monospace;
+
+    font-size: 0.85rem;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width: 600px){
+
+    .contenido-header h1{
+        font-size: 2rem;
+    }
+
+    .contenido-header p{
+        font-size: 1rem;
+    }
+
+    .comando{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.footer{
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 40px;
+
+    color: #800020;
+
+    font-size: 0.9rem;
+
+    font-family: 'JetBrains Mono', monospace;
+}
